@@ -1,5 +1,4 @@
 LSHTM Profiles and Discovery Module
-
 =Guidance=
 ==Overview==
 
