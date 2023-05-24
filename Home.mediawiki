@@ -1,8 +1,7 @@
 LSHTM Profiles and Discovery Module
 =Guidance=
 ==Overview==
-
-    The School's Web profiles system will shortly be be changing to a new system for editing and supplying data, and a new expanded profiles portal, the Elements Discovery module
+The School's Web profiles system will shortly be be changing to a new system for editing and supplying data, and a new expanded profiles portal, the Elements Discovery module
 
 Gateway v Discovery
 
