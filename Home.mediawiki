@@ -1,5 +1,5 @@
 LSHTM Profiles and Discovery Module
-___TOC___
+
 =Guidance=
 ==Overview==
 
@@ -379,7 +379,7 @@ Remind
 
 ==Go Live==
 September 2023
-__TOC__
+
 =Support=
 ==Documentation==
 What Goes Where
