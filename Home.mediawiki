@@ -2,98 +2,101 @@ LSHTM Profiles and Discovery Module
 =Guidance=
 ==Overview==
 
-DETAILS: The School's Web profiles system will shortly be be changing to a new system for editing and supplying data, and a new expanded profiles portal, the Elements Discovery module
+    The School's Web profiles system will shortly be be changing to a new system for editing and supplying data, and a new expanded profiles portal, the Elements Discovery module
 
 Gateway v Discovery
 
 
-DETAILS: The existing Gateway system for editing profiles will be retired, and all parts of the profile will be drawn from Elements, the School's Current Research Information System.
+    The existing Gateway system for editing profiles will be retired, and all parts of the profile will be drawn from Elements, the School's Current Research Information System.
 
 ===Legacy profiles===
 Continuity
 
 
-DETAILS: The existing People profiles will be retained as far as possible, to preserve the integrity of the School Website as a whole. They will continue to be updated, but now from data in Elements.
+    The existing People profiles will be retained as far as possible, to preserve the integrity of the School Website as a whole. They will continue to be updated, but now from data in Elements.
 
 Link to More Publications
 
 
-DETAILS: Currently the 'More Publications' link leads to a partial list of Publications, those that have been deposited as full-text in Research Online. In future this link will lead to a new expanded Profiles portal, the Elements Discovery Module, https://profiles.lshtm.ac.uk/
+    Currently the 'More Publications' link leads to a partial list of Publications, those that have been deposited as full-text in Research Online. In future this link will lead to a new expanded Profiles portal, the Elements Discovery Module, https://profiles.lshtm.ac.uk/
 
 ===Discovery Profiles===
 Broader profile
 
 
-DETAILS: As well as a full publications list, the Discovery portal will showcase Grants, Professional Activities, and eventually, Teaching Activities
+    As well as a full publications list, the Discovery portal will showcase Grants, Professional Activities, and eventually, Teaching Activities
 
 Instant updates
 
 
-DETAILS: Discovery profiles synchronize with Elements in real-time, so edits you make in Elements will appear in Discovery in 2-3 minutes.
+    Discovery profiles synchronize with Elements in real-time, so edits you make in Elements will appear in Discovery in 2-3 minutes.
 
 ==Coverage==
 
-DETAILS: All profiles will depend on having a active account on Elements. Accounts become inactive immediately when employment or registration finishes
+    All profiles will depend on having a active account on Elements. Accounts become inactive immediately when employment or registration finishes
 
 ===Academic===
 Current Staff
 
 
-DETAILS: Currently employed staff will have a Profile set to Public by default. Subsequent new staff profiles will be set to Internal only, to allow staff time to edit their details and add Publications, Grants and Activites.
+    Currently employed staff will have a Profile set to Public by default. Subsequent new staff profiles will be set to Internal only, to allow staff time to edit their details and add Publications, Grants and Activites.
 
 Emeritus
 
 
-DETAILS: Staff who are still active but no longer hold a contract of employment: accounts can be re-activated on request
+    Staff who are still active but no longer hold a contract of employment: accounts can be re-activated on request
 
 Distance Learning Tutors
 
 
-DETAILS: DL Tutors are not currently added automatically to Elements, but this is under review
+    DL Tutors are not currently added automatically to Elements, but this is under review
 
 Research Students
+
+
+    All current RD students have an ELements account
 
 Professional Support
 
 
-DETAILS: All PSP staff have Elements accounts
+    All PSP staff have Elements accounts
 
 MRC Units
 
 
-DETAILS: We hope to have all Academic staff from the Units set up in ELements shortly
+    We hope to have all Academic staff from the Units set up in ELements shortly
 
 Honorary
 
 
-DETAILS: Honorary and Visiting staff accounts can be set-up on request. Former staff can be re-enabled as Honorary
+    Honorary and Visiting staff accounts can be set-up on request. Former staff can be re-enabled as Honorary
 
 ==Privacy==
 
-DETAILS: Elements has a Profile privacy setting that will determine whether the user's profile will be displayed in Discovery, and the existing web profiles.
+    Elements has a Profile privacy setting that will determine whether the user's profile will be displayed in Discovery, and the existing web profiles.
 
 ===Current users public===
 
-DETAILS: All current Elements users will be set to Public by default. [This may be reviewed for PSP staff]
+    All current Elements users will be set to Public by default. [This may be reviewed for PSP staff]
 
 Eprints warning
 
 
-DETAILS: It is necessary to make all current users Public because this setting also affects the flow of data to Research Online. If you set an existing researcher to Internal, their authorship links will  disappear from all Journal Articles in Eprints, and their Author page will shrink or disappear entirely
+    It is necessary to make all current users Public because this setting also affects the flow of data to Research Online. If you set an existing researcher to Internal, their authorship links will  disappear from all Journal Articles in Eprints, and their Author page will shrink or disappear entirely
 
 New users
 
 
-DETAILS: Once the system is launched, new user accounts will be set to Internal by default, so that they can edit their profiles before making them Public. Or not.
+    Once the system is launched, new user accounts will be set to Internal by default, so that they can edit their profiles before making them Public. Or not.
 
 Object Privacy
 
 
-DETAILS: Individual entries and objects can be set to Internal if you wish them to appear in your CV template but not on your public profile
+    Individual entries and objects can be set to Internal if you wish them to appear in your CV template but not on your public profile
 
 ==Profile==
 
-DETAILS: Much of this will be familiar from the CV Template:
+    Much of this will be familiar from the CV Template:
 
 
 *Employment
@@ -111,22 +114,22 @@ DETAILS: Much of this will be familiar from the CV Template:
 Bio
 
 
-DETAILS: A general overview of your background and interests. There are also specific text fields for Research Interests and Teaching Summary, which appear on the Grants and Teaching tabs.  Note that this is a plain text field, and cannot include hyperlinks (unlike the current profiles). Links to other websites can be added as Web addresses or Media, see below
+    A general overview of your background and interests. There are also specific text fields for Research Interests and Teaching Summary, which appear on the Grants and Teaching tabs.  Note that this is a plain text field, and cannot include hyperlinks (unlike the current profiles). Links to other websites can be added as Web addresses or Media, see below
 
 Name
 
 
-DETAILS: Your name as recorded in HR or Registry may differ from that on your earlier profile. You can adjust the name displayed via Elements - Menu - My Profile - Preferred Name. If you adjust this to match your existing Web Profile, internal and external links to that will continue to work. Searches for your name will also respond to your 'Known as' alias in HR, and both your Preferred and HR names. Your new profile URL includes your Elements User-ID, so will always be unique regardless of name-clashes
+    Your name as recorded in HR or Registry may differ from that on your earlier profile. You can adjust the name displayed via Elements - Menu - My Profile - Preferred Name. If you adjust this to match your existing Web Profile, internal and external links to that will continue to work. Searches for your name will also respond to your 'Known as' alias in HR, and both your Preferred and HR names. Your new profile URL includes your Elements User-ID, so will always be unique regardless of name-clashes
 
 Web addresses
 
 
-DETAILS: These appear in a sidebar
+    These appear in a sidebar
 
 Media
 
 
-DETAILS: Videos, but Youtube only, unfortunately
+    Videos, but Youtube only, unfortunately
 
 Photo
 
@@ -134,76 +137,76 @@ Photo
 Favourites
 
 
-DETAILS: You can choose to mark some publications with a heart, as Selected/Favourites. These will be displayed as your selected publications in the website profiles. In the Discovery profile, Favourites will appear first, but you can switch to Most Recent First
+    You can choose to mark some publications with a heart, as Selected/Favourites. These will be displayed as your selected publications in the website profiles. In the Discovery profile, Favourites will appear first, but you can switch to Most Recent First
 
 ===Privacy===
 
-DETAILS: You can hide Publications from your profile by marking your relationship as Internal
+    You can hide Publications from your profile by marking your relationship as Internal
 
 Internal
 
 
-DETAILS: This will also remove them from your Author page on Research Online, though they will still be listed under year or other authors. Your name will not be highlighted in the author list
+    This will also remove them from your Author page on Research Online, though they will still be listed under year or other authors. Your name will not be highlighted in the author list
 
 Private
 
 
-DETAILS: This will also remove it from your CV template
+    This will also remove it from your CV template
 
 Sub-types
 
 
-DETAILS: The listing will not distinguish between Journal Articles and Editorial/Commentary - that distinction is unique to the CV template
+    The listing will not distinguish between Journal Articles and Editorial/Commentary - that distinction is unique to the CV template
 
 ==Grants==
 Research Interests
 
 
-DETAILS: A free-text summary of your research interests appears on the Grants page
+    A free-text summary of your research interests appears on the Grants page
 
 Grants from Agresso
 
 
-DETAILS: Research and Consultancy grants held by the School are imported into Elements once they are activated. Awarded grants still under contract negotiation will not appear. Nominal Grants are not imported
+    Research and Consultancy grants held by the School are imported into Elements once they are activated. Awarded grants still under contract negotiation will not appear. Nominal Grants are not imported
 
 ===Linking to Grants===
 
-DETAILS: The Principal Investigator is normally linked automatically based on the name held in Agresso. Sometimes this is out of date; fellowships may show the sponsor, not the recipient.
+    The Principal Investigator is normally linked automatically based on the name held in Agresso. Sometimes this is out of date; fellowships may show the sponsor, not the recipient.
 
 Adding Co-investigators
 
 
-DETAILS: You should generally only add yourself as Co-I or Co-PI if you are known to the funder in that capacity
+    You should generally only add yourself as Co-I or Co-PI if you are known to the funder in that capacity
 
 How to Link to Grant
 
 ===Modifying Grants===
 
-DETAILS: If you are linked to a Grant you are able to edit it, by adding a manual record
+    If you are linked to a Grant you are able to edit it, by adding a manual record
 
 ====Add Manual Record====
 
-DETAILS: Only these fields are displayed in Discovery
+    Only these fields are displayed in Discovery
 
 Title
 
 
-DETAILS: Titles as set in Agresso may not be very informative
+    Titles as set in Agresso may not be very informative
 
 Description
 
 
-DETAILS: This free-text field allows you to include more information about the project, such as abstract, value, collaborators, Ultimate Funder, etc.
+    This free-text field allows you to include more information about the project, such as abstract, value, collaborators, Ultimate Funder, etc.
 
 Funder
 
 
-DETAILS: The Funder field in Agresso contains either the Ultimate Funder, or the Lead Institution in cases where LSHTM is a sub-contractor
+    The Funder field in Agresso contains either the Ultimate Funder, or the Lead Institution in cases where LSHTM is a sub-contractor
 
 URL
 
 
-DETAILS: Link to funders award page, or project website
+    Link to funders award page, or project website
 
 Start Date
 
@@ -211,93 +214,93 @@ End Date
 
 ===Adding grants===
 
-DETAILS: There are other Grant types that you can add to cover those not fed from Agresso
+    There are other Grant types that you can add to cover those not fed from Agresso
 
 External
 
 
-DETAILS: Current or historic grants held at other institutions
+    Current or historic grants held at other institutions
 
 MRC
 
 
-DETAILS: Grants held by the MRC Units
+    Grants held by the MRC Units
 
 Other LSHTM
 
 
-DETAILS: Internal grants and fellowships, Public Engagement grants,  disbursements from institutional block grants.
+    Internal grants and fellowships, Public Engagement grants,  disbursements from institutional block grants.
 
 ==Professional Activities==
 Confidentiality
 
 
-DETAILS: be sure not to put anybody's personal data when listing activities such as reviewing grants, or mock interviews
+    be sure not to put anybody's personal data when listing activities such as reviewing grants, or mock interviews
 
 ===External===
 Distinctions
 
 
-DETAILS: Prizes, medals, Honours
+    Prizes, medals, Honours
 
 Learned Societies
 
 
-DETAILS: Membership, leadership, offices held
+    Membership, leadership, offices held
 
 Funders roles
 
 
-DETAILS: Advisory, review, board member, etc
+    Advisory, review, board member, etc
 
 Journal Roles
 
 
-DETAILS: Editor, peer review
+    Editor, peer review
 
 Committees
 
 
-DETAILS: Any activities not covered by the categories above, or by Publications or Grants
+    Any activities not covered by the categories above, or by Publications or Grants
 
 Other[???]
 
 
-DETAILS: TBD a more general catch-all category??
+    TBD a more general catch-all category??
 
 ===Internal===
 
-DETAILS: These local activities will not be published to your profile by default. You may choose to make individual items public
+    These local activities will not be published to your profile by default. You may choose to make individual items public
 
 LSHTM Leadership
 
 
-DETAILS: Faculty Deans, Dept Heads, Centre Directors
+    Faculty Deans, Dept Heads, Centre Directors
 
 LSHTM Citizenship
 
 
-DETAILS: Standing Committees, Working parties, Welfare roles, voluntary posts, Union officers, mentoring, etc
+    Standing Committees, Working parties, Welfare roles, voluntary posts, Union officers, mentoring, etc
 
 ==Teaching Activities==
 Teaching Summary
 
 
-DETAILS: Free-text field to describe your involvement in Teaching and Learning
+    Free-text field to describe your involvement in Teaching and Learning
 
 Research Degree Supervision [Under Construction]
 
 
-DETAILS: Either added manually, or drawn from SITS Registry database [??]
+    Either added manually, or drawn from SITS Registry database [??]
 
 Teaching Feed (under construction)
 
 
-DETAILS: We plan to draw data from the new Teaching Load and Allocation database, once it is running
+    We plan to draw data from the new Teaching Load and Allocation database, once it is running
 
 ==Labels==
 
-DETAILS: Users should edit their labels in Elements under the existing five label schemes.
+    Users should edit their labels in Elements under the existing five label schemes.
 
 - Research Areas
 
@@ -326,30 +329,30 @@ Users are encouraged to focus on their main specialisms rather than signalling t
 Vocabulary updates
 
 
-DETAILS: The controlled vocabularies for these labels are under review, but revisions will not be available in time for the launch of the new profiles. Further announcements will follow.
+    The controlled vocabularies for these labels are under review, but revisions will not be available in time for the launch of the new profiles. Further announcements will follow.
 
 ==Research Centres==
 
-DETAILS: There is a  menu on the Discovery Search page showing the School Research Centres.
+    There is a  menu on the Discovery Search page showing the School Research Centres.
 
 Linking to Research Centres
 
 
-DETAILS:  Users may link themselves to Centres via Elements - Menu -My Profile - Projects - <paper-clip icon> Add Project Relationship
+     Users may link themselves to Centres via Elements - Menu -My Profile - Projects - <paper-clip icon> Add Project Relationship
 
 ==Departments==
 
-DETAILS: There is a Departments menu on the Search Page. This is based on the Department that is recorded in the HR System. If this is incorrect, please contact HR
+    There is a Departments menu on the Search Page. This is based on the Department that is recorded in the HR System. If this is incorrect, please contact HR
 
 Research Students
 
 
-DETAILS: RD students are linked to their faculty, not a department
+    RD students are linked to their faculty, not a department
 
 PS Services
 
 
-DETAILS: Some PS service units are merged into a general heading of Professional Support
+    Some PS service units are merged into a general heading of Professional Support
 
 =Timeline=
 ==enable URL==
