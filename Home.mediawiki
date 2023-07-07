@@ -1,7 +1,7 @@
 LSHTM Profiles and Discovery Module
 =Guidance=
 ==Overview==
-https://github.com/aweirdnerd/DIscovery-Manual/blob/main/User-manual.mwiki 
+
 ''The School's Web profiles system will shortly be be changing to a new platform for editing and supplying data, and a new expanded profiles portal, the Elements Discovery module
 
 Gateway v Discovery
